@@ -89,5 +89,9 @@ supabase/
   be confirmed with the school academic office.
 - Terms per year: kept flexible in the database (`term` is any
   positive number) until the school confirms the number of terms.
-- Deployment (later): code on GitHub, deployed on Vercel. Add the same
-  two `NEXT_PUBLIC_SUPABASE_*` variables in Vercel's settings.
+- Deployment: code is on GitHub. The current site is fully static, so
+  it deploys to Cloudflare Pages as a static export (`output: "export"`
+  in `next.config.ts`, built into `out/`). When login and server-side
+  Supabase features are added, deployment must switch to a Next.js
+  adapter for Cloudflare. Add the two `NEXT_PUBLIC_SUPABASE_*`
+  variables in the hosting provider's settings when real values exist.
