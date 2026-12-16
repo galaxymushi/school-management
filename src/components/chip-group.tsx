@@ -21,7 +21,7 @@ export function ChipGroup<T extends string | number>({
 
   return (
     <fieldset disabled={disabled}>
-      <legend className="text-sm font-semibold text-slate-800">{legend}</legend>
+      <legend className="text-sm font-semibold text-slate-700">{legend}</legend>
       <div className="mt-2 flex flex-wrap gap-2">
         {options.map((option) => {
           const id = `${name}-${String(option)}`;
@@ -36,7 +36,7 @@ export function ChipGroup<T extends string | number>({
                 onChange={() => onChange(option)}
                 className="peer sr-only"
               />
-              <span className="inline-flex rounded-full border border-slate-300 bg-white px-3.5 py-1.5 text-sm font-semibold text-slate-700 transition-colors peer-checked:border-blue-700 peer-checked:bg-blue-700 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-blue-600 peer-focus-visible:ring-offset-2 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 hover:border-blue-600 hover:text-blue-800">
+              <span className="inline-flex rounded-full border border-white/70 bg-white/60 px-3.5 py-1.5 text-sm font-semibold text-slate-700 shadow-sm backdrop-blur transition-all duration-200 peer-checked:border-blue-500/70 peer-checked:bg-gradient-to-r peer-checked:from-blue-600 peer-checked:to-cyan-500 peer-checked:text-white peer-checked:shadow-lg peer-checked:shadow-blue-500/25 peer-focus-visible:ring-2 peer-focus-visible:ring-blue-600 peer-focus-visible:ring-offset-2 peer-disabled:cursor-not-allowed peer-disabled:opacity-50 hover:border-blue-400 hover:text-blue-700">
                 {formatOption ? formatOption(option) : String(option)}
               </span>
             </label>
