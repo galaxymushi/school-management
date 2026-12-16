@@ -102,7 +102,7 @@ export default function LoginPage() {
   }
 
   const inputClass =
-    "mt-1 block w-full rounded-lg border border-slate-300 bg-white/80 px-3 py-2.5 text-slate-900 placeholder:text-slate-400 transition-colors hover:border-slate-400 focus:border-blue-600 focus:ring-2 focus:ring-blue-600 focus:outline-none disabled:cursor-not-allowed disabled:opacity-60";
+    "mt-1 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-slate-900 placeholder:text-slate-400 transition-colors hover:border-slate-400 focus:border-blue-600 focus:ring-2 focus:ring-blue-600 focus:outline-none disabled:cursor-not-allowed disabled:opacity-60";
 
   return (
     <main className="flex flex-1 items-center justify-center px-4 py-14 sm:py-20">
@@ -115,7 +115,7 @@ export default function LoginPage() {
           Rudi mwanzo
         </Link>
 
-        <div className="glass mt-5 rounded-2xl p-6 sm:p-8">
+        <div className="card mt-5 rounded-2xl p-6 sm:p-8">
           <div className="flex flex-col items-center text-center">
             <span className="grid h-12 w-12 place-items-center rounded-2xl bg-blue-700 text-white">
               <CapIcon className="h-7 w-7" />

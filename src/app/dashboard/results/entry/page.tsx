@@ -1,8 +1,9 @@
 "use client";
 
-import { useId, useState, type ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import Link from "next/link";
 import DashboardShell from "@/components/dashboard-shell";
+import { ChipGroup } from "@/components/chip-group";
 
 const focusRing =
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2";
@@ -85,49 +86,6 @@ function InfoIcon({ className }: { className?: string }) {
       <path d="M12 11v5" />
       <path d="M12 7.8h.01" />
     </svg>
-  );
-}
-
-function ChipGroup<T extends string | number>({
-  legend,
-  options,
-  value,
-  onChange,
-  formatOption,
-}: {
-  legend: string;
-  options: T[];
-  value: T;
-  onChange: (value: T) => void;
-  formatOption?: (value: T) => string;
-}) {
-  const name = useId();
-
-  return (
-    <fieldset>
-      <legend className="text-sm font-semibold text-slate-800">{legend}</legend>
-      <div className="mt-2 flex flex-wrap gap-2">
-        {options.map((option) => {
-          const id = `${name}-${String(option)}`;
-          return (
-            <label key={id} htmlFor={id} className="cursor-pointer">
-              <input
-                id={id}
-                type="radio"
-                name={name}
-                value={String(option)}
-                checked={value === option}
-                onChange={() => onChange(option)}
-                className="peer sr-only"
-              />
-              <span className="inline-flex rounded-full border border-slate-300 bg-white/80 px-3.5 py-1.5 text-sm font-semibold text-slate-700 transition-colors peer-checked:border-blue-700 peer-checked:bg-blue-700 peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-blue-600 peer-focus-visible:ring-offset-2 hover:border-blue-600 hover:text-blue-800">
-                {formatOption ? formatOption(option) : String(option)}
-              </span>
-            </label>
-          );
-        })}
-      </div>
-    </fieldset>
   );
 }
 
@@ -298,7 +256,7 @@ export default function ResultsEntryPage() {
         alama zilizoingizwa {enteredCount}.
       </p>
 
-      <div className="glass mt-3 overflow-x-auto rounded-2xl">
+      <div className="card mt-3 overflow-x-auto rounded-2xl">
         <table className="w-full min-w-[560px] text-left text-sm">
           <thead>
             <tr className="border-b border-white/70 bg-white/60 text-slate-600">

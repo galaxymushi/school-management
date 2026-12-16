@@ -140,7 +140,7 @@ export default function AdminPage() {
         </h2>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {stats.map((stat) => (
-            <div key={stat.label} className="glass rounded-2xl p-5">
+            <div key={stat.label} className="card rounded-2xl p-5">
               <p className="text-sm font-medium text-slate-600">{stat.label}</p>
               <p className="mt-2 text-3xl font-bold text-blue-800">
                 {stat.value}
@@ -162,7 +162,7 @@ export default function AdminPage() {
           Msimamizi pekee ndiye anayeweza kubadilisha jukumu la mtumiaji.
         </p>
 
-        <div className="glass mt-3 overflow-x-auto rounded-2xl">
+        <div className="card mt-3 overflow-x-auto rounded-2xl">
           <table className="w-full min-w-[640px] text-left text-sm">
             <thead>
               <tr className="border-b border-white/70 bg-white/60 text-slate-600">
@@ -223,7 +223,7 @@ export default function AdminPage() {
             <ShieldIcon className="h-6 w-6 text-blue-700" />
             Hali ya usalama
           </h2>
-          <ul className="glass mt-3 space-y-3 rounded-2xl p-5">
+          <ul className="card mt-3 space-y-3 rounded-2xl p-5">
             {securityChecks.map((check) => (
               <li key={check} className="flex gap-3 text-sm text-slate-700">
                 <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-blue-700 text-white">
@@ -242,7 +242,7 @@ export default function AdminPage() {
           >
             Shughuli za hivi karibuni
           </h2>
-          <ul className="glass mt-3 divide-y divide-slate-200 rounded-2xl">
+          <ul className="card mt-3 divide-y divide-slate-200 rounded-2xl">
             {recentActivity.map((activity) => (
               <li
                 key={activity.text}

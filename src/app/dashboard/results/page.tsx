@@ -130,7 +130,7 @@ export default function ResultsPage() {
         </span>
       </div>
 
-      <div className="glass mt-6 flex flex-wrap items-center gap-4 rounded-2xl p-5">
+      <div className="card mt-6 flex flex-wrap items-center gap-4 rounded-2xl p-5">
         <span
           aria-hidden="true"
           className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-blue-700 text-base font-bold text-white"
@@ -169,7 +169,7 @@ export default function ResultsPage() {
         })}
       </div>
 
-      <div className="glass mt-4 overflow-x-auto rounded-2xl">
+      <div className="card mt-4 overflow-x-auto rounded-2xl">
         <table className="w-full min-w-[480px] text-left text-sm">
           <thead>
             <tr className="border-b border-white/70 bg-white/60 text-slate-600">

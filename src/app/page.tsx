@@ -153,7 +153,7 @@ export default function Home() {
 
   return (
     <>
-      <header className="sticky top-0 z-40 border-b border-white/60 bg-white/70 shadow-sm shadow-blue-900/5 backdrop-blur-xl">
+      <header className="sticky top-0 z-40 border-b border-slate-200 bg-white">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
           <Link
             href="/"
@@ -223,7 +223,7 @@ export default function Home() {
                 </Link>
                 <a
                   href="#huduma"
-                  className={`inline-flex items-center justify-center rounded-lg border border-white/70 bg-white/70 px-6 py-3 backdrop-blur font-semibold text-slate-800 transition-colors hover:border-blue-600 hover:text-blue-800 ${focusRing}`}
+                  className={`inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-800 transition-colors hover:border-blue-600 hover:text-blue-800 ${focusRing}`}
                 >
                   Angalia huduma
                 </a>
@@ -237,7 +237,7 @@ export default function Home() {
 
             <div
               aria-hidden="true"
-              className="glass rounded-2xl p-5 sm:p-6"
+              className="card rounded-2xl p-5 sm:p-6"
             >
               <div className="flex items-center justify-between gap-3">
                 <p className="font-semibold text-slate-900">Muhtasari wa mfumo</p>
@@ -247,15 +247,15 @@ export default function Home() {
               </div>
 
               <div className="mt-5 grid grid-cols-3 gap-3">
-                <div className="rounded-xl border border-blue-100 bg-white/70 p-3">
+                <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
                   <p className="text-xl font-bold text-blue-800">6</p>
                   <p className="mt-1 text-xs text-slate-500">Fomu, 1 hadi 6</p>
                 </div>
-                <div className="rounded-xl border border-blue-100 bg-white/70 p-3">
+                <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
                   <p className="text-xl font-bold text-blue-800">9</p>
                   <p className="mt-1 text-xs text-slate-500">Masomo ya msingi</p>
                 </div>
-                <div className="rounded-xl border border-blue-100 bg-white/70 p-3">
+                <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
                   <p className="text-sm leading-6 font-bold text-blue-800">NECTA</p>
                   <p className="mt-1 text-xs text-slate-500">Viwango vya alama</p>
                 </div>
@@ -292,7 +292,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="huduma" className="border-y border-white/50 bg-white/35 backdrop-blur-xl">
+        <section id="huduma" className="border-y border-slate-200 bg-white">
           <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
             <p className="text-sm font-semibold tracking-wide text-blue-700 uppercase">
               Huduma
@@ -307,7 +307,7 @@ export default function Home() {
             </p>
 
             <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
-              <article className="glass rounded-2xl p-6 transition hover:shadow-xl hover:shadow-blue-900/10">
+              <article className="card rounded-2xl p-6 transition hover:shadow-xl hover:shadow-blue-900/10">
                 <span className="grid h-11 w-11 place-items-center rounded-xl bg-blue-50 text-blue-700">
                   <UsersIcon className="h-6 w-6" />
                 </span>
@@ -320,7 +320,7 @@ export default function Home() {
                 </p>
               </article>
 
-              <article className="glass rounded-2xl p-6 transition hover:shadow-xl hover:shadow-blue-900/10">
+              <article className="card rounded-2xl p-6 transition hover:shadow-xl hover:shadow-blue-900/10">
                 <span className="grid h-11 w-11 place-items-center rounded-xl bg-blue-50 text-blue-700">
                   <BoardIcon className="h-6 w-6" />
                 </span>
@@ -333,7 +333,7 @@ export default function Home() {
                 </p>
               </article>
 
-              <article className="glass rounded-2xl p-6 transition hover:shadow-xl hover:shadow-blue-900/10">
+              <article className="card rounded-2xl p-6 transition hover:shadow-xl hover:shadow-blue-900/10">
                 <span className="grid h-11 w-11 place-items-center rounded-xl bg-blue-50 text-blue-700">
                   <HomeIcon className="h-6 w-6" />
                 </span>
@@ -346,7 +346,7 @@ export default function Home() {
                 </p>
               </article>
 
-              <article className="rounded-2xl border border-blue-800 bg-gradient-to-br from-blue-700 to-blue-900 p-6 text-white shadow-xl shadow-blue-900/20 transition hover:shadow-2xl hover:shadow-blue-900/25">
+              <article className="rounded-2xl bg-navy p-6 text-white shadow-sm transition hover:shadow-md">
                 <span className="grid h-11 w-11 place-items-center rounded-xl bg-white/10 text-blue-100">
                   <ChartIcon className="h-6 w-6" />
                 </span>
@@ -370,7 +370,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="usalama" className="bg-blue-100/40 backdrop-blur-xl">
+        <section id="usalama" className="bg-blue-50">
           <div className="mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-2">
             <div>
               <p className="text-sm font-semibold tracking-wide text-blue-700 uppercase">
@@ -462,7 +462,7 @@ export default function Home() {
               ))}
             </ol>
 
-            <div className="mt-14 flex flex-col gap-5 rounded-3xl bg-gradient-to-br from-blue-700 to-blue-900 p-8 text-white shadow-2xl shadow-blue-900/25 sm:p-10 lg:flex-row lg:items-center lg:justify-between">
+            <div className="mt-14 flex flex-col gap-5 rounded-2xl bg-navy p-8 text-white shadow-sm sm:p-10 lg:flex-row lg:items-center lg:justify-between">
               <div>
                 <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
                   Tayari kuingia?
@@ -484,7 +484,7 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="border-t border-white/60 bg-white/40 backdrop-blur-xl">
+      <footer className="border-t border-slate-200 bg-white">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-10 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-6">
           <p className="flex items-center gap-2 font-medium text-slate-700">
             <CapIcon className="h-5 w-5 text-blue-700" />

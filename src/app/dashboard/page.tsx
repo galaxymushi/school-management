@@ -166,7 +166,7 @@ export default function DashboardHomePage() {
           <Link
             key={href}
             href={href}
-            className={`group glass rounded-2xl p-5 transition hover:shadow-xl hover:shadow-blue-900/10 ${focusRing}`}
+            className={`group card rounded-2xl p-5 transition hover:shadow-xl hover:shadow-blue-900/10 ${focusRing}`}
           >
             <span className="flex items-start justify-between gap-3">
               <span className="grid h-11 w-11 place-items-center rounded-xl bg-blue-50 text-blue-700">
@@ -186,7 +186,7 @@ export default function DashboardHomePage() {
           </Link>
         ))}
 
-        <article className="cursor-not-allowed rounded-2xl border border-white/60 bg-white/40 p-5 backdrop-blur">
+        <article className="cursor-not-allowed rounded-2xl border border-slate-200 bg-slate-50 p-5">
           <span className="grid h-11 w-11 place-items-center rounded-xl bg-white text-slate-400">
             <HomeIcon className="h-6 w-6" />
           </span>
