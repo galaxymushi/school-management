@@ -91,7 +91,27 @@ supabase/
   positive number) until the school confirms the number of terms.
 - Deployment: code is on GitHub. The current site is fully static, so
   it deploys to Cloudflare Pages as a static export (`output: "export"`
-  in `next.config.ts`, built into `out/`). When login and server-side
-  Supabase features are added, deployment must switch to a Next.js
-  adapter for Cloudflare. Add the two `NEXT_PUBLIC_SUPABASE_*`
-  variables in the hosting provider's settings when real values exist.
+  in `next.config.ts`, built into `out/`). Deploys are built locally
+  (`npm run build`, then upload `out/` with Wrangler), so the values in
+  `.env.local` are baked into the build. When server-side Supabase
+  features beyond Auth are added, deployment must switch to a Next.js
+  adapter for Cloudflare.
+
+## Connecting a real Supabase project
+
+The login and dashboard code is already wired to Supabase Auth and the
+`profiles` table. To make it talk to a real project:
+
+1. Create a project at https://supabase.com (free tier is fine).
+2. In the new project, open **SQL Editor**, paste all of
+   `supabase/migrations/0001_init.sql`, and click **Run** once.
+3. Open **Project Settings, then API**. Copy the Project URL and the
+   anon public key into `.env.local` (replace the placeholder lines).
+   Never use the `service_role` key in this app.
+4. Tell the developer "imewekwa" so the app can be rebuilt, tested and
+   redeployed. `NEXT_PUBLIC_` values are baked in at build time, so a
+   rebuild is required after changing them.
+
+Until step 3 is done, the login page shows a "not connected to the
+database" message, and the dashboard screens run in clearly labelled
+preview mode with sample data.

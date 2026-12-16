@@ -4,7 +4,7 @@ import { useState } from "react";
 import DashboardShell from "@/components/dashboard-shell";
 
 const focusRing =
-  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2";
+  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2";
 
 type ResultRow = {
   subject: string;
@@ -87,9 +87,9 @@ function gradeChipClass(grade: string) {
     return "border-red-200 bg-red-50 text-red-700";
   }
   if (grade === "A" || grade === "B") {
-    return "border-teal-200 bg-teal-50 text-teal-800";
+    return "border-blue-200 bg-blue-50 text-blue-800";
   }
-  return "border-stone-200 bg-stone-100 text-stone-700";
+  return "border-slate-200 bg-slate-100 text-slate-700";
 }
 
 export default function ResultsPage() {
@@ -101,13 +101,13 @@ export default function ResultsPage() {
 
   return (
     <DashboardShell>
-      <p className="text-sm font-semibold tracking-wide text-teal-700 uppercase">
+      <p className="text-sm font-semibold tracking-wide text-blue-700 uppercase">
         Matokeo
       </p>
-      <h1 className="mt-2 text-3xl font-bold tracking-tight text-stone-900">
+      <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-900">
         Matokeo ya mwanafunzi
       </h1>
-      <p className="mt-3 max-w-2xl text-stone-600">
+      <p className="mt-3 max-w-2xl text-slate-600">
         Chagua aina ya mtihani kuona alama kwa kila somo.
       </p>
 
@@ -122,20 +122,20 @@ export default function ResultsPage() {
         </span>
       </div>
 
-      <div className="mt-6 flex flex-wrap items-center gap-4 rounded-2xl border border-stone-200 bg-white p-5">
+      <div className="glass mt-6 flex flex-wrap items-center gap-4 rounded-2xl p-5">
         <span
           aria-hidden="true"
-          className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-teal-700 text-base font-bold text-white"
+          className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-blue-700 text-base font-bold text-white"
         >
           AJ
         </span>
         <div className="min-w-0">
-          <p className="font-semibold text-stone-900">Amina J. Mhando (mfano)</p>
-          <p className="text-sm text-stone-600">
+          <p className="font-semibold text-slate-900">Amina J. Mhando (mfano)</p>
+          <p className="text-sm text-slate-600">
             Fomu 2, Stream A &middot; Mwaka wa masomo 2026
           </p>
         </div>
-        <span className="ml-auto rounded-full border border-teal-200 bg-teal-50 px-3 py-1 text-sm font-semibold text-teal-800">
+        <span className="ml-auto rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-sm font-semibold text-blue-800">
           Division ya mfano: {activeExam.division}
         </span>
       </div>
@@ -151,8 +151,8 @@ export default function ResultsPage() {
               onClick={() => setExamCode(exam.code)}
               className={`rounded-full border px-3.5 py-1.5 text-sm font-semibold transition-colors ${
                 active
-                  ? "border-teal-700 bg-teal-700 text-white hover:bg-teal-800"
-                  : "border-stone-300 bg-white text-stone-700 hover:border-teal-600 hover:text-teal-800"
+                  ? "border-blue-700 bg-blue-700 text-white hover:bg-blue-800"
+                  : "border-slate-300 bg-white text-slate-700 hover:border-blue-600 hover:text-blue-800"
               } ${focusRing}`}
             >
               {exam.label}
@@ -161,19 +161,19 @@ export default function ResultsPage() {
         })}
       </div>
 
-      <div className="mt-4 overflow-x-auto rounded-2xl border border-stone-200 bg-white">
+      <div className="glass mt-4 overflow-x-auto rounded-2xl">
         <table className="w-full min-w-[480px] text-left text-sm">
           <thead>
-            <tr className="border-b border-stone-200 bg-stone-50 text-stone-600">
+            <tr className="border-b border-white/70 bg-white/60 text-slate-600">
               <th scope="col" className="px-4 py-3 font-semibold">Somo</th>
               <th scope="col" className="px-4 py-3 font-semibold">Alama</th>
               <th scope="col" className="px-4 py-3 font-semibold">Daraja</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-stone-200">
+          <tbody className="divide-y divide-slate-200">
             {rows.map((row) => (
-              <tr key={row.subject} className="text-stone-800">
-                <td className="px-4 py-3 font-semibold text-stone-900">
+              <tr key={row.subject} className="text-slate-800">
+                <td className="px-4 py-3 font-semibold text-slate-900">
                   {row.subject}
                 </td>
                 <td className="px-4 py-3 whitespace-nowrap">
@@ -193,7 +193,7 @@ export default function ResultsPage() {
         </table>
       </div>
 
-      <p className="mt-4 text-sm leading-relaxed text-stone-600">
+      <p className="mt-4 text-sm leading-relaxed text-slate-600">
         Madaraja hapa ni ya mfano wa kuonyesha tu. Mfumo halisi utatoa
         daraja na division kwa mizani ya NECTA iliyohifadhiwa kwenye
         database, si kwa kuhesabu kwenye code ya skrini.

@@ -2,7 +2,7 @@ import Link from "next/link";
 import DashboardShell from "@/components/dashboard-shell";
 
 const focusRing =
-  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2";
+  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2";
 
 function UsersIcon({ className }: { className?: string }) {
   return (
@@ -119,13 +119,13 @@ const modules = [
 export default function DashboardHomePage() {
   return (
     <DashboardShell>
-      <p className="text-sm font-semibold tracking-wide text-teal-700 uppercase">
+      <p className="text-sm font-semibold tracking-wide text-blue-700 uppercase">
         Dashboard
       </p>
-      <h1 className="mt-2 text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
+      <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
         Karibu kwenye mfumo wako.
       </h1>
-      <p className="mt-3 max-w-2xl text-stone-600">
+      <p className="mt-3 max-w-2xl text-slate-600">
         Chagua sehemu unayotaka kufanya kazi nayo. Sehemu hizi kwa sasa
         zinaonyesha mwonekano wenye data ya mfano hadi database halisi
         itakapounganishwa.
@@ -136,35 +136,35 @@ export default function DashboardHomePage() {
           <Link
             key={href}
             href={href}
-            className={`group rounded-2xl border border-stone-200 bg-white p-5 transition hover:border-teal-600 hover:shadow-lg hover:shadow-stone-900/5 ${focusRing}`}
+            className={`group glass rounded-2xl p-5 transition hover:shadow-xl hover:shadow-blue-900/10 ${focusRing}`}
           >
             <span className="flex items-start justify-between gap-3">
-              <span className="grid h-11 w-11 place-items-center rounded-xl bg-teal-50 text-teal-700">
+              <span className="grid h-11 w-11 place-items-center rounded-xl bg-blue-50 text-blue-700">
                 <Icon className="h-6 w-6" />
               </span>
-              <ArrowIcon className="h-5 w-5 text-stone-400 transition-colors group-hover:text-teal-700" />
+              <ArrowIcon className="h-5 w-5 text-slate-400 transition-colors group-hover:text-blue-700" />
             </span>
-            <h2 className="mt-4 text-lg font-semibold text-stone-900">
+            <h2 className="mt-4 text-lg font-semibold text-slate-900">
               {title}
             </h2>
-            <p className="mt-2 text-sm leading-relaxed text-stone-600">
+            <p className="mt-2 text-sm leading-relaxed text-slate-600">
               {text}
             </p>
-            <span className="mt-4 inline-flex text-sm font-semibold text-teal-700">
+            <span className="mt-4 inline-flex text-sm font-semibold text-blue-700">
               Fungua sehemu
             </span>
           </Link>
         ))}
 
-        <article className="cursor-not-allowed rounded-2xl border border-stone-200 bg-stone-100 p-5">
-          <span className="grid h-11 w-11 place-items-center rounded-xl bg-white text-stone-400">
+        <article className="cursor-not-allowed rounded-2xl border border-white/60 bg-white/40 p-5 backdrop-blur">
+          <span className="grid h-11 w-11 place-items-center rounded-xl bg-white text-slate-400">
             <HomeIcon className="h-6 w-6" />
           </span>
-          <h2 className="mt-4 text-lg font-semibold text-stone-400">Wazazi</h2>
-          <p className="mt-2 text-sm leading-relaxed text-stone-500">
+          <h2 className="mt-4 text-lg font-semibold text-slate-400">Wazazi</h2>
+          <p className="mt-2 text-sm leading-relaxed text-slate-500">
             Taarifa za walezi na uhusiano wa watoto wao.
           </p>
-          <span className="mt-4 inline-flex rounded-full border border-stone-200 bg-white px-2.5 py-1 text-xs font-semibold text-stone-500">
+          <span className="mt-4 inline-flex rounded-full border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-500">
             Inakuja hivi karibuni
           </span>
         </article>

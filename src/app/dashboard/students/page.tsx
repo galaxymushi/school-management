@@ -4,7 +4,7 @@ import { useState } from "react";
 import DashboardShell from "@/components/dashboard-shell";
 
 const focusRing =
-  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2";
+  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2";
 
 type Student = {
   reg: string;
@@ -83,13 +83,13 @@ export default function StudentsPage() {
 
   return (
     <DashboardShell>
-      <p className="text-sm font-semibold tracking-wide text-teal-700 uppercase">
+      <p className="text-sm font-semibold tracking-wide text-blue-700 uppercase">
         Wanafunzi
       </p>
-      <h1 className="mt-2 text-3xl font-bold tracking-tight text-stone-900">
+      <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-900">
         Kumbukumbu za wanafunzi
       </h1>
-      <p className="mt-3 max-w-2xl text-stone-600">
+      <p className="mt-3 max-w-2xl text-slate-600">
         Tafuta mwanafunzi kwa jina au nambari ya usajili, au chumiza kwa
         fomu.
       </p>
@@ -107,7 +107,7 @@ export default function StudentsPage() {
 
       <div className="mt-6 flex flex-col gap-4">
         <div className="relative max-w-md">
-          <SearchIcon className="pointer-events-none absolute top-1/2 left-3 h-5 w-5 -translate-y-1/2 text-stone-400" />
+          <SearchIcon className="pointer-events-none absolute top-1/2 left-3 h-5 w-5 -translate-y-1/2 text-slate-400" />
           <label htmlFor="student-search" className="sr-only">
             Tafuta mwanafunzi
           </label>
@@ -117,7 +117,7 @@ export default function StudentsPage() {
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="Tafuta kwa jina au nambari ya usajili..."
-            className="block w-full rounded-lg border border-stone-300 bg-white py-2.5 pr-3 pl-10 text-stone-900 placeholder:text-stone-400 focus:border-teal-600 focus:ring-2 focus:ring-teal-600 focus:outline-none"
+            className="block w-full rounded-lg border border-slate-300 bg-white/80 py-2.5 pr-3 pl-10 text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:ring-2 focus:ring-blue-600 focus:outline-none"
           />
         </div>
 
@@ -132,8 +132,8 @@ export default function StudentsPage() {
                 onClick={() => setFormFilter(option)}
                 className={`rounded-full border px-3.5 py-1.5 text-sm font-semibold transition-colors ${
                   active
-                    ? "border-teal-700 bg-teal-700 text-white hover:bg-teal-800"
-                    : "border-stone-300 bg-white text-stone-700 hover:border-teal-600 hover:text-teal-800"
+                    ? "border-blue-700 bg-blue-700 text-white hover:bg-blue-800"
+                    : "border-slate-300 bg-white text-slate-700 hover:border-blue-600 hover:text-blue-800"
                 } ${focusRing}`}
               >
                 {option === "all" ? "Fomu zote" : `Fomu ${option}`}
@@ -143,14 +143,14 @@ export default function StudentsPage() {
         </div>
       </div>
 
-      <p className="mt-5 text-sm text-stone-600" role="status">
+      <p className="mt-5 text-sm text-slate-600" role="status">
         Inaonyesha wanafunzi {filtered.length} wa mfano.
       </p>
 
-      <div className="mt-3 overflow-x-auto rounded-2xl border border-stone-200 bg-white">
+      <div className="glass mt-3 overflow-x-auto rounded-2xl">
         <table className="w-full min-w-[680px] text-left text-sm">
           <thead>
-            <tr className="border-b border-stone-200 bg-stone-50 text-stone-600">
+            <tr className="border-b border-white/70 bg-white/60 text-slate-600">
               <th scope="col" className="px-4 py-3 font-semibold">Nambari ya usajili</th>
               <th scope="col" className="px-4 py-3 font-semibold">Jina kamili</th>
               <th scope="col" className="px-4 py-3 font-semibold">Jinsia</th>
@@ -159,16 +159,16 @@ export default function StudentsPage() {
               <th scope="col" className="px-4 py-3 font-semibold">Simu</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-stone-200">
+          <tbody className="divide-y divide-slate-200">
             {filtered.map((student) => (
-              <tr key={student.reg} className="text-stone-800">
+              <tr key={student.reg} className="text-slate-800">
                 <td className="px-4 py-3 font-medium">{student.reg}</td>
-                <td className="px-4 py-3 font-semibold text-stone-900">
+                <td className="px-4 py-3 font-semibold text-slate-900">
                   {student.name}
                 </td>
                 <td className="px-4 py-3">{student.gender}</td>
                 <td className="px-4 py-3">
-                  <span className="inline-flex rounded-full border border-teal-200 bg-teal-50 px-2.5 py-1 text-xs font-semibold text-teal-800">
+                  <span className="inline-flex rounded-full border border-blue-200 bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-800">
                     Fomu {student.form} &middot; Stream {student.stream}
                   </span>
                 </td>
@@ -180,7 +180,7 @@ export default function StudentsPage() {
         </table>
 
         {filtered.length === 0 ? (
-          <p className="p-6 text-center text-stone-600">
+          <p className="p-6 text-center text-slate-600">
             Hakuna mwanafunzi wa mfano anayeendana na utafutaji wako.
           </p>
         ) : null}

@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
 
 const focusRing =
-  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2";
+  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2";
 
 function BackIcon({ className }: { className?: string }) {
   return (
@@ -102,28 +102,28 @@ export default function LoginPage() {
   }
 
   const inputClass =
-    "mt-1 block w-full rounded-lg border border-stone-300 bg-white px-3 py-2.5 text-stone-900 placeholder:text-stone-400 transition-colors hover:border-stone-400 focus:border-teal-600 focus:ring-2 focus:ring-teal-600 focus:outline-none disabled:cursor-not-allowed disabled:opacity-60";
+    "mt-1 block w-full rounded-lg border border-slate-300 bg-white/80 px-3 py-2.5 text-slate-900 placeholder:text-slate-400 transition-colors hover:border-slate-400 focus:border-blue-600 focus:ring-2 focus:ring-blue-600 focus:outline-none disabled:cursor-not-allowed disabled:opacity-60";
 
   return (
-    <main className="flex flex-1 items-center justify-center bg-stone-50 px-4 py-14 sm:py-20">
+    <main className="flex flex-1 items-center justify-center px-4 py-14 sm:py-20">
       <div className="w-full max-w-md">
         <Link
           href="/"
-          className={`inline-flex items-center gap-2 rounded-md text-sm font-medium text-stone-600 hover:text-teal-800 ${focusRing}`}
+          className={`inline-flex items-center gap-2 rounded-md text-sm font-medium text-slate-600 hover:text-blue-800 ${focusRing}`}
         >
           <BackIcon className="h-4 w-4" />
           Rudi mwanzo
         </Link>
 
-        <div className="mt-5 rounded-2xl border border-stone-200 bg-white p-6 shadow-xl shadow-stone-900/5 sm:p-8">
+        <div className="glass mt-5 rounded-2xl p-6 sm:p-8">
           <div className="flex flex-col items-center text-center">
-            <span className="grid h-12 w-12 place-items-center rounded-2xl bg-teal-700 text-white">
+            <span className="grid h-12 w-12 place-items-center rounded-2xl bg-blue-700 text-white">
               <CapIcon className="h-7 w-7" />
             </span>
-            <h1 className="mt-4 text-2xl font-bold tracking-tight text-stone-900">
+            <h1 className="mt-4 text-2xl font-bold tracking-tight text-slate-900">
               Ingia kwenye mfumo
             </h1>
-            <p className="mt-2 text-sm text-stone-600">
+            <p className="mt-2 text-sm text-slate-600">
               Tumia barua pepe na nenosiri ulivyosajiliwa.
             </p>
           </div>
@@ -142,7 +142,7 @@ export default function LoginPage() {
             <div>
               <label
                 htmlFor="email"
-                className="block text-sm font-medium text-stone-800"
+                className="block text-sm font-medium text-slate-800"
               >
                 Barua pepe
               </label>
@@ -163,7 +163,7 @@ export default function LoginPage() {
             <div>
               <label
                 htmlFor="password"
-                className="block text-sm font-medium text-stone-800"
+                className="block text-sm font-medium text-slate-800"
               >
                 Nenosiri
               </label>
@@ -185,13 +185,13 @@ export default function LoginPage() {
               type="submit"
               disabled={loading}
               aria-busy={loading}
-              className={`w-full rounded-lg bg-teal-700 px-6 py-3 font-semibold text-white transition-colors hover:bg-teal-800 active:bg-teal-900 disabled:cursor-not-allowed disabled:bg-teal-700/60 ${focusRing}`}
+              className={`w-full rounded-lg bg-blue-700 px-6 py-3 font-semibold text-white transition-colors hover:bg-blue-800 active:bg-blue-900 disabled:cursor-not-allowed disabled:bg-blue-700/60 ${focusRing}`}
             >
               {loading ? "Inaingia..." : "Ingia"}
             </button>
           </form>
 
-          <p className="mt-6 border-t border-stone-200 pt-5 text-center text-sm text-stone-600">
+          <p className="mt-6 border-t border-slate-200 pt-5 text-center text-sm text-slate-600">
             Huna akaunti? Mwombe msimamizi wa shule akusajili.
           </p>
         </div>

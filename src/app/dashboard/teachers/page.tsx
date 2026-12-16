@@ -71,13 +71,13 @@ export default function TeachersPage() {
 
   return (
     <DashboardShell>
-      <p className="text-sm font-semibold tracking-wide text-teal-700 uppercase">
+      <p className="text-sm font-semibold tracking-wide text-blue-700 uppercase">
         Walimu
       </p>
-      <h1 className="mt-2 text-3xl font-bold tracking-tight text-stone-900">
+      <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-900">
         Majukumu ya walimu
       </h1>
-      <p className="mt-3 max-w-2xl text-stone-600">
+      <p className="mt-3 max-w-2xl text-slate-600">
         Kila mwalimu amepewa somo, fomu na stream maalum. Mfumo humruhusu
         kuingiza alama za sehemu yake tu.
       </p>
@@ -94,7 +94,7 @@ export default function TeachersPage() {
       </div>
 
       <div className="relative mt-6 max-w-md">
-        <SearchIcon className="pointer-events-none absolute top-1/2 left-3 h-5 w-5 -translate-y-1/2 text-stone-400" />
+        <SearchIcon className="pointer-events-none absolute top-1/2 left-3 h-5 w-5 -translate-y-1/2 text-slate-400" />
         <label htmlFor="teacher-search" className="sr-only">
           Tafuta mwalimu au somo
         </label>
@@ -104,33 +104,33 @@ export default function TeachersPage() {
           value={query}
           onChange={(event) => setQuery(event.target.value)}
           placeholder="Tafuta kwa jina la mwalimu au somo..."
-          className="block w-full rounded-lg border border-stone-300 bg-white py-2.5 pr-3 pl-10 text-stone-900 placeholder:text-stone-400 focus:border-teal-600 focus:ring-2 focus:ring-teal-600 focus:outline-none"
+          className="block w-full rounded-lg border border-slate-300 bg-white/80 py-2.5 pr-3 pl-10 text-slate-900 placeholder:text-slate-400 focus:border-blue-600 focus:ring-2 focus:ring-blue-600 focus:outline-none"
         />
       </div>
 
-      <p className="mt-5 text-sm text-stone-600" role="status">
+      <p className="mt-5 text-sm text-slate-600" role="status">
         Inaonyesha majukumu {filtered.length} ya mfano.
       </p>
 
-      <div className="mt-3 overflow-x-auto rounded-2xl border border-stone-200 bg-white">
+      <div className="glass mt-3 overflow-x-auto rounded-2xl">
         <table className="w-full min-w-[560px] text-left text-sm">
           <thead>
-            <tr className="border-b border-stone-200 bg-stone-50 text-stone-600">
+            <tr className="border-b border-white/70 bg-white/60 text-slate-600">
               <th scope="col" className="px-4 py-3 font-semibold">Jina la mwalimu</th>
               <th scope="col" className="px-4 py-3 font-semibold">Somo</th>
               <th scope="col" className="px-4 py-3 font-semibold">Fomu</th>
               <th scope="col" className="px-4 py-3 font-semibold">Stream</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-stone-200">
+          <tbody className="divide-y divide-slate-200">
             {filtered.map((teacher) => (
-              <tr key={`${teacher.name}-${teacher.subject}`} className="text-stone-800">
-                <td className="px-4 py-3 font-semibold text-stone-900">
+              <tr key={`${teacher.name}-${teacher.subject}`} className="text-slate-800">
+                <td className="px-4 py-3 font-semibold text-slate-900">
                   {teacher.name}
                 </td>
                 <td className="px-4 py-3">{teacher.subject}</td>
                 <td className="px-4 py-3">
-                  <span className="inline-flex rounded-full border border-teal-200 bg-teal-50 px-2.5 py-1 text-xs font-semibold text-teal-800">
+                  <span className="inline-flex rounded-full border border-blue-200 bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-800">
                     Fomu {teacher.form}
                   </span>
                 </td>
@@ -141,7 +141,7 @@ export default function TeachersPage() {
         </table>
 
         {filtered.length === 0 ? (
-          <p className="p-6 text-center text-stone-600">
+          <p className="p-6 text-center text-slate-600">
             Hakuna jukumu la mfano linaloendana na utafutaji wako.
           </p>
         ) : null}

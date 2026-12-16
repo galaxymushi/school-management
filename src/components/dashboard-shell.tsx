@@ -7,7 +7,7 @@ import type { User } from "@supabase/supabase-js";
 import { createClient } from "@/lib/supabase/client";
 
 const focusRing =
-  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2";
+  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2";
 
 type Profile = {
   full_name: string | null;
@@ -246,8 +246,8 @@ export default function DashboardShell({
 
   if (loading) {
     return (
-      <main className="flex flex-1 items-center justify-center bg-stone-50 px-4 py-20">
-        <p className="text-stone-600" role="status">
+      <main className="flex flex-1 items-center justify-center px-4 py-20">
+        <p className="text-slate-600" role="status">
           Inapakia...
         </p>
       </main>
@@ -260,25 +260,25 @@ export default function DashboardShell({
 
   const linkClass = (href: string) =>
     pathname === href
-      ? "border-teal-700 bg-teal-700 text-white"
-      : "border-stone-200 bg-white text-stone-700 hover:border-teal-600 hover:text-teal-800";
+      ? "border-blue-700 bg-blue-700 text-white"
+      : "border-white/70 bg-white/70 text-slate-700 backdrop-blur hover:border-blue-600 hover:text-blue-800";
 
   return (
-    <div className="flex flex-1 flex-col bg-stone-50">
-      <header className="sticky top-0 z-40 border-b border-stone-200 bg-white">
+    <div className="flex flex-1 flex-col">
+      <header className="sticky top-0 z-40 border-b border-white/60 bg-white/70 shadow-sm shadow-blue-900/5 backdrop-blur-xl">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
           <Link
             href="/"
             className={`flex items-center gap-3 rounded-lg ${focusRing}`}
           >
-            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-teal-700 text-white">
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-blue-700 text-white">
               <CapIcon className="h-6 w-6" />
             </span>
             <span className="leading-tight">
-              <span className="block font-bold text-stone-900">
+              <span className="block font-bold text-slate-900">
                 Usimamizi wa Shule
               </span>
-              <span className="block text-xs text-stone-500">
+              <span className="block text-xs text-slate-500">
                 Fomu 1 hadi 6
               </span>
             </span>
@@ -291,19 +291,19 @@ export default function DashboardShell({
               </span>
             ) : null}
             {roleLabel ? (
-              <span className="hidden rounded-full border border-teal-200 bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-800 sm:inline-flex">
+              <span className="hidden rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-800 sm:inline-flex">
                 {roleLabel}
               </span>
             ) : null}
             {user?.email ? (
-              <span className="hidden max-w-56 truncate text-sm text-stone-600 md:block">
+              <span className="hidden max-w-56 truncate text-sm text-slate-600 md:block">
                 {user.email}
               </span>
             ) : null}
             {preview ? (
               <Link
                 href="/login"
-                className={`rounded-lg bg-teal-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-teal-800 active:bg-teal-900 ${focusRing}`}
+                className={`rounded-lg bg-blue-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-blue-800 active:bg-blue-900 ${focusRing}`}
               >
                 Ingia
               </Link>
@@ -312,7 +312,7 @@ export default function DashboardShell({
                 type="button"
                 onClick={handleLogout}
                 disabled={loggingOut}
-                className={`rounded-lg border border-stone-300 bg-white px-4 py-2 text-sm font-semibold text-stone-800 transition-colors hover:border-teal-600 hover:text-teal-800 disabled:cursor-not-allowed disabled:opacity-60 ${focusRing}`}
+                className={`rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-800 transition-colors hover:border-blue-600 hover:text-blue-800 disabled:cursor-not-allowed disabled:opacity-60 ${focusRing}`}
               >
                 {loggingOut ? "Inatoka..." : "Toka"}
               </button>
@@ -366,11 +366,11 @@ export default function DashboardShell({
             ))}
             <span
               aria-disabled="true"
-              className="inline-flex shrink-0 cursor-not-allowed items-center gap-2 rounded-lg border border-stone-200 bg-stone-100 px-3.5 py-2.5 text-sm font-semibold whitespace-nowrap text-stone-400"
+              className="inline-flex shrink-0 cursor-not-allowed items-center gap-2 rounded-lg border border-slate-200 bg-slate-100 px-3.5 py-2.5 text-sm font-semibold whitespace-nowrap text-slate-400"
             >
               <HomeIcon className="h-5 w-5" />
               Wazazi
-              <span className="rounded-full border border-stone-200 bg-white px-2 py-0.5 text-[10px] font-bold text-stone-500">
+              <span className="rounded-full border border-slate-200 bg-white px-2 py-0.5 text-[10px] font-bold text-slate-500">
                 Inakuja
               </span>
             </span>
