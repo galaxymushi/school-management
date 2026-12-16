@@ -198,12 +198,12 @@ const navSections: Array<{ title: string; items: NavItem[] }> = [
     title: "Usimamizi",
     items: [
       { label: "Msimamizi", href: "/dashboard/admin", Icon: ShieldIcon },
-      { label: "Mahudhurio", href: null, Icon: CalendarIcon },
-      { label: "Fedha", href: null, Icon: CashIcon },
-      { label: "Ratiba", href: null, Icon: ClockIcon },
-      { label: "Mawasiliano", href: null, Icon: MegaphoneIcon },
-      { label: "Ripoti", href: null, Icon: FileIcon },
-      { label: "Mipangilio", href: null, Icon: SettingsIcon },
+      { label: "Mahudhurio", href: "/dashboard/attendance", Icon: CalendarIcon },
+      { label: "Fedha", href: "/dashboard/finance", Icon: CashIcon },
+      { label: "Ratiba", href: "/dashboard/timetable", Icon: ClockIcon },
+      { label: "Mawasiliano", href: "/dashboard/communications", Icon: MegaphoneIcon },
+      { label: "Ripoti", href: "/dashboard/reports", Icon: FileIcon },
+      { label: "Mipangilio", href: "/dashboard/settings", Icon: SettingsIcon },
     ],
   },
 ];
