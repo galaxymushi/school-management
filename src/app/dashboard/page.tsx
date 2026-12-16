@@ -95,6 +95,24 @@ function ArrowIcon({ className }: { className?: string }) {
   );
 }
 
+function ShieldIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M12 3l7 3v5c0 4.6-3 7.7-7 9-4-1.3-7-4.4-7-9V6z" />
+      <path d="M9 12l2 2 4-4" />
+    </svg>
+  );
+}
+
 const modules = [
   {
     title: "Wanafunzi",
@@ -113,6 +131,18 @@ const modules = [
     text: "Alama za wanafunzi na madaraja kwa mizani ya NECTA.",
     href: "/dashboard/results",
     Icon: ChartIcon,
+  },
+  {
+    title: "Kuingiza matokeo",
+    text: "Andika alama za mtihani kwa fomu, stream na somo.",
+    href: "/dashboard/results/entry",
+    Icon: ChartIcon,
+  },
+  {
+    title: "Msimamizi",
+    text: "Watumiaji na majukumu yao, pamoja na hali ya usalama.",
+    href: "/dashboard/admin",
+    Icon: ShieldIcon,
   },
 ];
 

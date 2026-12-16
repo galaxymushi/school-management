@@ -153,11 +153,49 @@ function InfoIcon({ className }: { className?: string }) {
   );
 }
 
+function EditIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M4 20h4.5L20 8.5a2.1 2.1 0 0 0-3-3L5.5 17z" />
+      <path d="M14.5 7.5l2 2" />
+    </svg>
+  );
+}
+
+function ShieldIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M12 3l7 3v5c0 4.6-3 7.7-7 9-4-1.3-7-4.4-7-9V6z" />
+      <path d="M9 12l2 2 4-4" />
+    </svg>
+  );
+}
+
 const navItems = [
   { label: "Muhtasari", href: "/dashboard", Icon: GridIcon },
   { label: "Wanafunzi", href: "/dashboard/students", Icon: UsersIcon },
   { label: "Walimu", href: "/dashboard/teachers", Icon: BoardIcon },
   { label: "Matokeo", href: "/dashboard/results", Icon: ChartIcon },
+  { label: "Kuingiza matokeo", href: "/dashboard/results/entry", Icon: EditIcon },
+  { label: "Msimamizi", href: "/dashboard/admin", Icon: ShieldIcon },
 ];
 
 export default function DashboardShell({

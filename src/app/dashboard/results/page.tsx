@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import DashboardShell from "@/components/dashboard-shell";
 
 const focusRing =
@@ -110,6 +111,13 @@ export default function ResultsPage() {
       <p className="mt-3 max-w-2xl text-slate-600">
         Chagua aina ya mtihani kuona alama kwa kila somo.
       </p>
+
+      <Link
+        href="/dashboard/results/entry"
+        className={`mt-4 inline-flex items-center gap-2 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-800 active:bg-blue-900 ${focusRing}`}
+      >
+        Kuingiza matokeo mapya
+      </Link>
 
       <div
         role="alert"
